@@ -1,0 +1,18 @@
+<Window xmlns="https://github.com/avaloniaui"
+
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="AvoloniaSecondProject1.CreateAndChengeItem">
+
+	<Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto" Background="#F08080">
+		<TextBlock Text="ФИО:" Grid.Row="0"/>
+		<TextBox Grid.Row="1" Width="150" Margin="0 0 2000 0" Name="ItemId"/>
+		<TextBlock Text="Номер телефона:" Grid.Row="2"/>
+		<TextBox Grid.Row="4" Width="150" Margin="0 0 2000 0" Name="Name"/>
+		<TextBlock Text="Описание:" Grid.Row="5" />
+		<TextBox Grid.Row="6" Width="150" Height="68" Margin="0 0 2000 0" Name="Derscription"/>
+		
+	</Grid>
+</Window>
